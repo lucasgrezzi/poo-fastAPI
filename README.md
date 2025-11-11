@@ -1,10 +1,23 @@
 # 🐍 Curso de Programação Orientada a Objetos (POO) em Python
 
+***
+
+## 🌳 AVISO IMPORTANTE: ESTRUTURA DO REPOSITÓRIO
+
+Este repositório contém dois projetos distintos e separados por *branches*:
+
+* **Branch `poo-course` (ATUAL):** Contém este projeto de POO e todo o seu material de estudo.
+* **Branch `fastapi-api-consumer`:** Contém o projeto separado de consumo de API desenvolvido com FastAPI.
+
+Para acessar o projeto FastAPI, altere sua *branch* local usando: `git checkout fastapi-api-consumer`
+
+***
+
 Este diretório contém os códigos e exercícios desenvolvidos durante o curso de POO em Python, focando na aplicação de seus quatro pilares: **Encapsulamento, Herança, Abstração e Polimorfismo**.
 
 ---
 
-## 🏗️ Módulo 02: Polimorfismo e Métodos Abstratos
+## 🏗️ Polimorfismo e Métodos Abstratos
 
 Esta seção do código demonstra a implementação do pilar do **Polimorfismo**, focando na flexibilidade e na organização do código do cardápio.
 
@@ -30,7 +43,7 @@ Esta seção do código demonstra a implementação do pilar do **Polimorfismo**
 * **Herança:** Implementação das classes filhas `Bebida` e `Prato`, utilizando `super()` para herdar a estrutura da classe pai.
 * **Modularização:** Organização inicial das classes em módulos (`.py` files).
 
-
+---
 
 ## 👨‍💻 Autor
 
